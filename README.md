@@ -1,15 +1,27 @@
-#BlueWe
+# BlueWe Onboarding
 
-My software development journey
-##Goals
+My software development journey as I develop my skills and contribute to BlueWe.
 
--Learn HTML
--Learn CSS
--Learn Javascript
--Learn FastAPI
--Learn Supabase
+## Learning Goals
 
-##project
+- HTML
+- CSS
+- JavaScript
+- React
+- Python
+- FastAPI
+- Supabase
+- Git and GitHub
 
-Building the foundation for BlueWe
+## Project
 
+Building the technical foundation for the BlueWe cybersecurity project.
+
+## Progress
+
+- [x] Set up Git and GitHub
+- [x] Create my first repository
+- [x] Upload my first commit
+- [ ] Complete the Chrome extension onboarding task
+- [ ] Connect the extension to FastAPI
+- [ ] Connect FastAPI to Supabase
